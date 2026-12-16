@@ -1,0 +1,6 @@
+tidevice==0.9.7
+# tidevice's CLI imports pkg_resources, which setuptools 82 removed.
+setuptools<82
+pymobiledevice3==11.26.0
+paramiko==5.1.0
+PyMySQL==1.1.1

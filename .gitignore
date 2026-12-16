@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+dist/
+.env
+.env.*
+*.log
+/release/
+/tools/platform-tools/
+
+# Local bundles, device payloads, and credentials
+*.zip
+*.apk
+*.ipa
+*.pem
+*.key
+*.ppk
+id_rsa
+id_ed25519
+/distribution-cache/
+/runtime/
+
+/config/local.json

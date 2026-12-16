@@ -1,0 +1,308 @@
+{
+  "type": "test-tools-event-spec-demo",
+  "version": 1,
+  "source": "triggered_ad_events_2026-11-25.json",
+  "note": "Example derived from observed log fields; replace with the approved tracking specification for real missing-event checks.",
+  "events": [
+    {
+      "event": "ad_reward_new",
+      "fields": [
+        "properties.adid",
+        "properties.campaign_id",
+        "properties.campaign_name",
+        "properties.claim_id",
+        "properties.code",
+        "properties.creative_id",
+        "properties.creative_name",
+        "properties.login_distribution_channel",
+        "properties.num",
+        "properties.oaid",
+        "properties.re_attribution_times",
+        "properties.statistic_version",
+        "properties.strategy_type",
+        "properties.user_segment"
+      ]
+    },
+    {
+      "event": "n_ad_canshow",
+      "fields": [
+        "properties.adid",
+        "properties.campaign_id",
+        "properties.campaign_name",
+        "properties.creative_id",
+        "properties.creative_name",
+        "properties.item_id",
+        "properties.login_distribution_channel",
+        "properties.oaid",
+        "properties.re_attribution_times",
+        "properties.result",
+        "properties.statistic_version",
+        "properties.strategy_type",
+        "properties.type",
+        "properties.user_segment"
+      ]
+    },
+    {
+      "event": "n_ad_click",
+      "fields": [
+        "properties.adid",
+        "properties.campaign_id",
+        "properties.campaign_name",
+        "properties.creative_id",
+        "properties.creative_name",
+        "properties.currency",
+        "properties.ecpm",
+        "properties.item_id",
+        "properties.login_distribution_channel",
+        "properties.m_pid",
+        "properties.m_sdk_name",
+        "properties.oaid",
+        "properties.pid",
+        "properties.re_attribution_times",
+        "properties.revenue",
+        "properties.sdk_name",
+        "properties.statistic_version",
+        "properties.strategy_type",
+        "properties.type",
+        "properties.user_segment"
+      ]
+    },
+    {
+      "event": "n_ad_displayed",
+      "fields": [
+        "properties.adid",
+        "properties.campaign_id",
+        "properties.campaign_name",
+        "properties.creative_id",
+        "properties.creative_name",
+        "properties.currency",
+        "properties.ecpm",
+        "properties.item_id",
+        "properties.login_distribution_channel",
+        "properties.m_pid",
+        "properties.m_sdk_name",
+        "properties.oaid",
+        "properties.pid",
+        "properties.re_attribution_times",
+        "properties.revenue",
+        "properties.sdk_name",
+        "properties.statistic_version",
+        "properties.strategy_type",
+        "properties.type",
+        "properties.user_segment"
+      ]
+    },
+    {
+      "event": "n_ad_fill",
+      "fields": [
+        "properties.adid",
+        "properties.campaign_id",
+        "properties.campaign_name",
+        "properties.creative_id",
+        "properties.creative_name",
+        "properties.currency",
+        "properties.ecpm",
+        "properties.login_distribution_channel",
+        "properties.m_pid",
+        "properties.m_sdk_name",
+        "properties.oaid",
+        "properties.pid",
+        "properties.re_attribution_times",
+        "properties.revenue",
+        "properties.sdk_name",
+        "properties.statistic_version",
+        "properties.strategy_type",
+        "properties.type",
+        "properties.user_segment"
+      ]
+    },
+    {
+      "event": "n_ad_hidden",
+      "fields": [
+        "properties.adid",
+        "properties.campaign_id",
+        "properties.campaign_name",
+        "properties.creative_id",
+        "properties.creative_name",
+        "properties.currency",
+        "properties.ecpm",
+        "properties.item_id",
+        "properties.login_distribution_channel",
+        "properties.m_pid",
+        "properties.m_sdk_name",
+        "properties.oaid",
+        "properties.pid",
+        "properties.re_attribution_times",
+        "properties.revenue",
+        "properties.sdk_name",
+        "properties.statistic_version",
+        "properties.strategy_type",
+        "properties.type",
+        "properties.user_segment"
+      ]
+    },
+    {
+      "event": "n_ad_imp",
+      "fields": [
+        "properties.adid",
+        "properties.campaign_id",
+        "properties.campaign_name",
+        "properties.creative_id",
+        "properties.creative_name",
+        "properties.currency",
+        "properties.ecpm",
+        "properties.item_id",
+        "properties.login_distribution_channel",
+        "properties.m_pid",
+        "properties.m_sdk_name",
+        "properties.oaid",
+        "properties.pid",
+        "properties.re_attribution_times",
+        "properties.revenue",
+        "properties.sdk_name",
+        "properties.statistic_version",
+        "properties.strategy_type",
+        "properties.type",
+        "properties.user_segment"
+      ]
+    },
+    {
+      "event": "n_ad_request",
+      "fields": [
+        "properties.adid",
+        "properties.campaign_id",
+        "properties.campaign_name",
+        "properties.creative_id",
+        "properties.creative_name",
+        "properties.login_distribution_channel",
+        "properties.oaid",
+        "properties.pid",
+        "properties.re_attribution_times",
+        "properties.sdk_name",
+        "properties.statistic_version",
+        "properties.strategy_type",
+        "properties.type",
+        "properties.user_segment"
+      ]
+    },
+    {
+      "event": "n_ad_reward",
+      "fields": [
+        "properties.adid",
+        "properties.campaign_id",
+        "properties.campaign_name",
+        "properties.creative_id",
+        "properties.creative_name",
+        "properties.currency",
+        "properties.ecpm",
+        "properties.item_id",
+        "properties.login_distribution_channel",
+        "properties.m_pid",
+        "properties.m_sdk_name",
+        "properties.oaid",
+        "properties.pid",
+        "properties.re_attribution_times",
+        "properties.revenue",
+        "properties.sdk_name",
+        "properties.statistic_version",
+        "properties.strategy_type",
+        "properties.user_segment"
+      ]
+    },
+    {
+      "event": "n_ad_reward_give",
+      "fields": [
+        "properties.adid",
+        "properties.campaign_id",
+        "properties.campaign_name",
+        "properties.creative_id",
+        "properties.creative_name",
+        "properties.currency",
+        "properties.ecpm",
+        "properties.item_id",
+        "properties.login_distribution_channel",
+        "properties.m_pid",
+        "properties.m_sdk_name",
+        "properties.oaid",
+        "properties.pid",
+        "properties.re_attribution_times",
+        "properties.revenue",
+        "properties.sdk_name",
+        "properties.statistic_version",
+        "properties.strategy_type",
+        "properties.user_segment"
+      ]
+    },
+    {
+      "event": "n_adscene_show",
+      "fields": [
+        "properties.adid",
+        "properties.campaign_id",
+        "properties.campaign_name",
+        "properties.creative_id",
+        "properties.creative_name",
+        "properties.item_id",
+        "properties.login_distribution_channel",
+        "properties.oaid",
+        "properties.re_attribution_times",
+        "properties.statistic_version",
+        "properties.strategy_type",
+        "properties.user_segment"
+      ]
+    },
+    {
+      "event": "n_asset_update_AD",
+      "fields": [
+        "properties.adid",
+        "properties.campaign_id",
+        "properties.campaign_name",
+        "properties.creative_id",
+        "properties.creative_name",
+        "properties.ecpm_type",
+        "properties.item_id",
+        "properties.login_distribution_channel",
+        "properties.oaid",
+        "properties.re_attribution_times",
+        "properties.source",
+        "properties.statistic_version",
+        "properties.strategy_type",
+        "properties.user_segment",
+        "properties.value"
+      ]
+    },
+    {
+      "event": "n_o_adscene_click",
+      "fields": [
+        "properties.adid",
+        "properties.campaign_id",
+        "properties.campaign_name",
+        "properties.creative_id",
+        "properties.creative_name",
+        "properties.item_id",
+        "properties.login_distribution_channel",
+        "properties.oaid",
+        "properties.re_attribution_times",
+        "properties.statistic_version",
+        "properties.strategy_type",
+        "properties.user_segment"
+      ]
+    },
+    {
+      "event": "n_r_adscene_click",
+      "fields": [
+        "properties.adid",
+        "properties.campaign_id",
+        "properties.campaign_name",
+        "properties.creative_id",
+        "properties.creative_name",
+        "properties.item_id",
+        "properties.login_distribution_channel",
+        "properties.oaid",
+        "properties.re_attribution_times",
+        "properties.statistic_version",
+        "properties.strategy_type",
+        "properties.user_segment"
+      ]
+    }
+  ]
+}

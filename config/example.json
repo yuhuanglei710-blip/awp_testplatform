@@ -1,0 +1,16 @@
+{
+  "values": {
+    "web.prod.example.com": "web.prod.example.com",
+    "api.prod.example.com": "api.prod.example.com",
+    "hdapi.dev.example.com": "hdapi.dev.example.com",
+    "hdweb.dev.example.com": "hdweb.dev.example.com",
+    "admin.dev.example.com": "admin.dev.example.com",
+    "hdadmin.dev.example.com": "hdadmin.dev.example.com",
+    "web.dev.example.com": "web.dev.example.com",
+    "api.dev.example.com": "api.dev.example.com",
+    "game.dev.example.com": "game.dev.example.com",
+    "res.dev.example.com": "res.dev.example.com",
+    "production-channel": "production-channel",
+    "ios-web-channel": "ios-web-channel"
+  }
+}
